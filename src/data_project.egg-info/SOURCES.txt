@@ -1,0 +1,10 @@
+pyproject.toml
+setup.py
+src/data_project/__init__.py
+src/data_project/__main__.py
+src/data_project/db.py
+src/data_project.egg-info/PKG-INFO
+src/data_project.egg-info/SOURCES.txt
+src/data_project.egg-info/dependency_links.txt
+src/data_project.egg-info/requires.txt
+src/data_project.egg-info/top_level.txt
