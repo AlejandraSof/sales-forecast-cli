@@ -1,4 +1,4 @@
-# Data Project
+# Sales-Forecast Analysis 
 
 **Python + SQLite** sample application that loads order data from Excel, maintains a small **SQLite** database, and runs a **seasonal linear regression** to forecast **daily revenue** for **Q1 2018** using **2015–2017** history—with optional **CSV** export and **PNG** charts.
 
