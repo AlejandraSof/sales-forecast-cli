@@ -8,3 +8,10 @@ venv/
 *.db
 *.egg-info/
 .DS_Store
+
+# Matplotlib cache when using data/.mplconfig
+data/.mplconfig/
+
+# Generated local outputs (keep committed chart under assets/)
+data/*.csv
+data/*.png
